@@ -31,7 +31,7 @@ I'm a **Frontend Developer** with a passion for building clean, performant, and 
 * I’m looking for help with deep-diving into **Service Workers** for complex PWA caching strategies.
 
 ### 📫 Reach me
-* **LinkedIn:** https://linkedin.com/in/albin-gärdelöv-namn
+* **LinkedIn:** https://linkedin.com/in/albin-gärdelöv
 * **Email:** albin@gardelov.com
 
 ---
