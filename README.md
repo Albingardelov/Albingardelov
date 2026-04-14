@@ -14,10 +14,17 @@ I'm a **Frontend Developer** with a passion for building clean, performant, and 
 * Exploring the possibilities of **Web Assembly (Wasm)** in frontend.
 
 ### 🛠 Tech Stack
+
+**Frontend & Styling**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
+
+**Backend & Database**
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### 👯 Collaboration & Help
 * I’m looking to collaborate on **Open Source UI libraries** or accessibility-focused projects.
@@ -28,6 +35,3 @@ I'm a **Frontend Developer** with a passion for building clean, performant, and 
 * **Email:** albin@dinmail.se
 
 ---
-
-### ⚡ Fun Fact
-I spend way too much time tweaking CSS transitions to get that "perfect" 300ms bounce.
